@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kindergarten Fun</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="class.html" class="active">Class</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Our Classes</h1>
+            <p>Explore our engaging class schedules and activities.</p>
+        </div>
+    </section>
+
+    <section class="programs">
+        <div class="container">
+            <h2>Class Details</h2>
+            <div class="grid">
+                <div class="program-card">
+                    <h3>Morning Playtime</h3>
+                    <p>9 AM - 11 AM: Interactive games and learning.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Art Session</h3>
+                    <p>11 AM - 12 PM: Creative painting and crafts.</p>
+                </div>
+                <div class="program-card">
+                    <h3>STEM Workshop</h3>
+                    <p>1 PM - 2 PM: Hands-on science experiments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <h2>Class Gallery</h2>
+            <div class="grid">
+                <img src="https://cdn.shopify.com/s/files/1/0070/5901/3716/files/Kindergarten.webp?v=1686795836" alt="Class 1">
+                <img src="https://i.ytimg.com/vi/0Egr2Xxr95k/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG-B4AC0AWKAgwIABABGEsgZShfMA8=&rs=AOn4CLDSgakWPYFRgr0JzaViSWcNDx0_hQ" alt="Class 2">
+                <img src="https://preschool.fpcvicksburg.org/uploads/7/8/7/2/7872297/7523034_orig.jpg?0" alt="Class 3">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Kindergarten Fun. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>

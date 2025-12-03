@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kindergarten Fun</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="class.html">Class</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Our Blog</h1>
+            <p>Latest news, tips, and stories from Kindergarten Fun.</p>
+        </div>
+    </section>
+
+    <section class="blog-posts">
+        <div class="container">
+            <h2>Recent Posts</h2>
+            <div class="grid">
+                <div class="blog-post">
+                    <img src="https://brightchamps.com/blog/wp-content/uploads/2023/12/Educational-Indoor-Activities-Math-Learning-Fun-1.webp" alt="Blog 1">
+                    <h3>Fun Learning Activities</h3>
+                    <p>Discover creative ways to engage your child at home.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+                <div class="blog-post">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpDyF93NDxfQT66zMYQqnALG6ybExa7I7kuA&s" alt="Blog 2">
+                    <h3>Back to School Tips</h3>
+                    <p>Prepare your little one for a successful school year.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+                <div class="blog-post">
+                    <img src="https://cdn.prod.website-files.com/66d3d04b471f696dd27e3750/6834111f7dc94e80c4cd8cd6_image.webp" alt="Blog 3">
+                    <h3>Parent-Teacher Meetings</h3>
+                    <p>Why they matter and how to make the most of them.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+    <br>
+
+    <footer>
+        <div class="footer-wrappper footer-bg"">
+            <p>&copy; 2023 Kindergarten Fun. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('show');
+        }

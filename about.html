@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kindergarten Fun</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="class.html">Class</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>About Kindergarten Fun</h1>
+            <p>Learn more about our mission and team.</p>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div>
+                <h2>Our Story</h2>
+                <p>Founded in 2010, Kindergarten Fun has been dedicated to providing high-quality early education. We believe in fostering curiosity and joy in learning.</p>
+                <h3>Our Team</h3>
+                <p>Experienced educators passionate about child development.</p>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdjdHsKVg6Yfl6zJxPwo99nUoiytsrqfTqBg&s" alt="Team">
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <h2>Class Gallery</h2>
+            <div class="grid">
+                <img src="https://cdn.shopify.com/s/files/1/0070/5901/3716/files/Kindergarten.webp?v=1686795836" alt="Class 1">
+                <img src="https://i.ytimg.com/vi/0Egr2Xxr95k/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AG-B4AC0AWKAgwIABABGEsgZShfMA8=&rs=AOn4CLDSgakWPYFRgr0JzaViSWcNDx0_hQ" alt="Class 2">
+                <img src="https://preschool.fpcvicksburg.org/uploads/7/8/7/2/7872297/7523034_orig.jpg?0" alt="Class 3">
+            </div>
+        </div>
+        <br>
+        <br>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Kindergarten Fun. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>

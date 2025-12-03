@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Kindergarten Fun</div>
+            <nav>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul id="nav-menu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="class.html">Class</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to Kindergarten Fun!</h1>
+            <p>Where learning meets play. Enroll your child today!</p>
+            <a href="contact.html" class="btn">Contact</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div>
+                <h2>About Us</h2>
+                <p>At Kindergarten Fun, we provide a nurturing environment for young minds to grow. Our experienced teachers focus on creativity, learning, and fun activities.</p>
+                <a href="about.html" class="btn">About</a>
+            </div>
+            <img src="https://media.istockphoto.com/id/1402700264/photo/teacher-with-a-group-of-elementary-students-playing-with-toy-blocks.jpg?s=612x612&w=0&k=20&c=VXOEyDfm5ZFbMjZ3Eu1Z62iigeI02SOg7IDmRb5jw3c=" alt="Kids playing">
+        </div>
+    </section>
+
+    <section id="programs" class="programs">
+        <div class="container">
+            <h2>Our Programs</h2>
+            <div class="grid">
+                <div class="program-card">
+                    <h3>Play-Based Learning</h3>
+                    <p>Fun activities to develop motor skills and social interaction.</p>
+                </div>
+                <div class="program-card">
+                    <h3>Art & Creativity</h3>
+                    <p>Express yourself through painting, music, and crafts.</p>
+                </div>
+                <div class="program-card">
+                    <h3>STEM Basics</h3>
+                    <p>Introduction to science, technology, engineering, and math.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="class.html" class="btn">Class</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="grid">
+                <img src="https://nifplay.org/wp-content/uploads/2022/03/teacher-leading-small-class.jpg" alt="Classroom">
+                <img src="https://images.stockcake.com/public/a/7/4/a7459a81-443d-44a1-a2e3-fe0266dfdebb_large/preschool-playtime-activity-stockcake.jpg" alt="Playtime">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqU8NWAjdF6HD63iA5zUHfyH3LpvA_sS4zGg&s" alt="Arts">
+                <img src="https://images.squarespace-cdn.com/content/v1/571f1fa85559868d44de01c7/1530088259414-HCUUMOO14WA3ZSQXAUVY/Teamwork+at+our+outdoor+kindergarten" alt="Outdoor">
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>What Parents Say</h2>
+            <div class="grid">
+                <div class="testimonial">
+                    <p>"My child loves coming here every day!"</p>
+                    <cite>- Parent A</cite>
+                </div>
+                <div class="testimonial">
+                    <p>"Great teachers and a safe environment."</p>
+                    <cite>- Parent B</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Kindergarten Fun. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('show');
+        }
+    </script>
+</body>
+</html>
